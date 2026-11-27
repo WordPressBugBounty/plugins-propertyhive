@@ -3,7 +3,7 @@ Contributors: PropertyHive,BIOSTALL
 Tags: property, real estate, estate agents, property import, crm
 Requires at least: 5.6
 Tested up to: 7.1
-Stable tag: 2.4.0
+Stable tag: 2.5.0
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -11,96 +11,129 @@ Building a property website? Property Hive has everything you need to get starte
 
 == Description ==
 
-Hey you. Are you looking to showcase and sell your properties? YOUR website is your most valuable marketing tool and we've got the plugin to get you up and running.
+= Turn WordPress into a property website =
 
-= Using the Property Hive core plugin you can quickly: =
+Property Hive gives estate agents and WordPress developers the foundations to build and manage a property website in WordPress.
 
-* Add property search to any existing theme
-* Allow users to filter property listings with configurable search forms
-* Display search results
-* Create property details pages 
-* Store and manage your properties in WordPress
-* Access a wide array of shortcodes
+Add property search, listings and property pages. Manage your properties directly in WordPress or connect your CRM to keep them automatically up to date. Use our free CRM, connect to the property portals and add more tools whenever you need them.
 
-= Features included in the core plugin: =
+Start with the free core plugin, then build the setup that works for you.
 
-* Store and manage properties
-* Search forms
-* Search results page
-* Property details page
-* Property enquiry/book viewing form
-* Shortcodes
-* Mortgage calculator
-* Stamp duty calculator
-* Rental yield calculator
-* Rental affordability calculator
-* EPC generator
-* QR generator
-* White label
+= Everything you need to get started =
+
+The free Property Hive plugin gives you the tools to create and manage a working property website in WordPress, including:
+
+* Property search forms
+* Search results and property listings
+* Property details pages
+* Property enquiry and viewing forms
+* Sales, lettings and commercial properties
+* Property management in WordPress
+* A free estate agency CRM
 * Elementor and Divi support
-* Yoast, AIOSEO and Rank Math compatibility	
 * Customisable templates
-* Property Hive CRM
-* International support for real estate agents worldwide
-* Manage sales, lettings and commercial properties, student accommodation and more
+* Shortcodes
+* Mortgage, stamp duty, rental yield and affordability calculators
+* EPC and QR code generators
+* International settings and multiple currencies
+* Yoast, AIOSEO and Rank Math compatibility
 
-= What are the benefits of using the Property Hive plugin? = 
+Use Property Hive with your existing WordPress theme, page builders, our free Honeycomb theme or build something completely bespoke.
 
-* **It's flexible** – you can use Property Hive with any standard theme or use our own free theme [Honeycomb](https://wp-property-hive.com/theme-options/honeycomb/)
-* **It's customisable** – you can achieve any layout
-* **It's well supported** – you can trust our plugin
-* **It's extendable** – you can access a host of premium features to enhance your site
+To make getting started even easier, Property Hive includes an optional onboarding wizard that guides you through the initial setup when you first activate the plugin.
 
-= Extendable Pro features: =
+= Connect your CRM and keep your website in sync =
 
-* Import property listings from the leading CRMs including Alto, Street, Loop, Reapit, 10ninety, SME Professional, dezrez, Kyero, agentOS, Juvo, Jupix, Arthur Online, VaultEA, Kato and more
-* Export property listings to property portals such as Rightmove, Zoopla, OnTheMarket and many more
+Already manage your properties in an estate agency CRM?
+
+Property Hive can automatically import properties from more than 50 CRM formats, including Alto, Reapit, Street, Loop, RTDF, XML, CSV and many more.
+
+Update your CRM and we’ll take care of the website. Properties can be added, updated and removed automatically, so you only need to manage them in one place.
+
+[Find out about Property Import](https://wp-property-hive.com/import-properties/?src=wordpress)
+
+= Send your properties to the portals =
+
+Manage your properties in WordPress? Property Hive can send them automatically to Rightmove, Zoopla, OnTheMarket and other property portals across the globe.
+
+Update once and keep everything in sync.
+
+[Find out about Property Export](https://wp-property-hive.com/export-properties/?src=wordpress)
+
+= Make it work your way =
+
+Every agency is different, so Property Hive doesn't lock you into one theme, one CRM or one way of building your website.
+
+Choose the tools you need and add more when you need them, including:
+
 * Map Search
-* Draw-a-search
+* Draw a Search
 * Radial Search
-* Shortlist
+* Shortlists
 * Saved searches
-* Search results promos
 * Location autocomplete
-* Infinite scroll
-* Send to friend
-* Printable brochures
-* Window cards
+* Search results promotions
+* Printable brochures and window cards
 * Digital displays
-* Property portal builder
-* Property Hive CRM tools (calendar, tasks and more)
+* Additional CRM tools
+* Property portal feeds
+* CRM imports
+* And more
 
-[Update to PRO here](https://wp-property-hive.com/pricing/?src=wordpress&link=a)
+[Explore Property Hive add ons](https://wp-property-hive.com/add-ons/?src=wordpress)
 
-= We're loved by developers because: =
+= Built for WordPress. Built to be customised. =
 
-* Property Hive is rich with customisable templates that make even the most bespoke builds possible
-* We've got over 250 WordPress hooks, filters and actions that let you extend Property Hive to match your client's requirements
-* Property Hive integrates with the WordPress REST API
-* You can white label Property Hive and brand it how you like
-* Property Hive is open source meaning you can use GitHub to contribute to the code or raise issues for us or other developers to address
-* You can access our feature roadmap and are welcome to comment on features or 'watch' cards to get notified as they progress 
+Property Hive takes care of the property foundations while leaving developers free to build on top.
 
-= Resources and support: =
+You can:
 
-[Support and documentation](https://wp-property-hive.com/support/)
-[Support policy](https://wp-property-hive.com/support/support-policy/)
+* Override and customise templates
+* Use WordPress hooks, filters and actions
+* Work with the WordPress REST API
+* Build completely bespoke property websites
+* White label Property Hive
+* Contribute to our open source code
 
-= Testimonials: =
+Whether you're using a theme, a page builder or building from scratch, Property Hive gives you plenty of scope to make it your own.
 
-Don't just take our word for it! [Read our reviews here](https://wordpress.org/support/plugin/propertyhive/reviews/).
+[Property Hive for developers](https://wp-property-hive.com/developers/?src=wordpress)
+
+= Start free =
+
+The Property Hive core plugin and CRM are free to use.
+
+If you need more, you can add property imports, portal feeds and other tools through our paid plans. Start with what you need today and add more whenever you're ready.
+
+[View plans and pricing](https://wp-property-hive.com/pricing/?src=wordpress)
+
+= Support and documentation =
+
+Need a hand? Property Hive is built and supported by a small team who know it inside out.
+
+[Browse support and documentation](https://wp-property-hive.com/support/?src=wordpress)
+
+[Read our support policy](https://wp-property-hive.com/support/support-policy/?src=wordpress)
+
+= What do people think? =
+
+Don't just take our word for it. Have a look at what other Property Hive users have to say.
+
+[Read Property Hive reviews](https://wordpress.org/support/plugin/propertyhive/reviews/)
 
 == External services ==
 
 Services depend on enabled features and configuration:
 
-* Property Hive: periodic license checks send the key and site URL. Unless Usage Data Sharing is disabled, they also send environment details, configured import/export destinations, usage totals and published-record counts. Pro requests send the Pro key and site/instance identifiers. Admin screens fetch add-on details, news and update notices. An optional deactivation survey sends your reason/comments and, unless anonymous is selected, site/diagnostic details. [Privacy](https://wp-property-hive.com/privacy-policy/) | [Terms](https://wp-property-hive.com/terms-of-service/).
+* Property Hive: periodic license checks send the key, site URL, active Property Hive plugins and file checksums. Unless Usage Data Sharing is disabled, they also send environment details, all active and inactive plugins, configured import/export destinations, usage totals and published-record counts. Pro requests send the Pro key and site/instance identifiers. Admin screens fetch add-on details, news and update notices. An optional deactivation survey sends your reason/comments and, unless anonymous is selected, site/diagnostic details. [Privacy](https://wp-property-hive.com/privacy-policy/) | [Terms](https://wp-property-hive.com/terms-of-service/).
 * Currency rates: the daily currency task retrieves GBP exchange rates from the [exchange API](https://github.com/fawazahmed0/exchange-api) via jsDelivr, sending normal server request metadata. [Privacy](https://www.jsdelivr.com/terms/privacy-policy) | [Terms](https://www.jsdelivr.com/terms/terms-of-use).
 * Maps/geocoding: configured map services receive property coordinates, typed/stored addresses or search keywords, API keys/tokens and request metadata when maps display or addresses are looked up. Google: [Privacy](https://policies.google.com/privacy), [Terms](https://cloud.google.com/maps-platform/terms). Mapbox: [Privacy](https://www.mapbox.com/legal/privacy), [Terms](https://www.mapbox.com/legal/tos). OpenStreetMap: [Privacy](https://osmfoundation.org/wiki/Privacy_Policy), [Tile policy](https://operations.osmfoundation.org/policies/tiles/), [Nominatim policy](https://operations.osmfoundation.org/policies/nominatim/). Nominatim limits requests to one per second and prohibits submitting personal/confidential data.
 * CAPTCHA: when configured on a form, the provider's browser script processes visitor/device and interaction data to detect abuse. Form submissions send the resulting token and configured secret to the provider for verification. Google reCAPTCHA: [Privacy](https://policies.google.com/privacy), [Terms](https://cloud.google.com/terms/service-terms). hCaptcha: [Privacy](https://www.hcaptcha.com/privacy), [Terms](https://www.hcaptcha.com/terms). Cloudflare Turnstile: [Privacy](https://www.cloudflare.com/turnstile-privacy-policy/), [Terms](https://www.cloudflare.com/website-terms/).
 * Remote media and virtual tours: providers you configure receive requests when media is imported or viewed. Consult that provider's terms and privacy policy before configuring its URL.
 
 Bundled date-range picker: Dan Grossman's Date Range Picker 3.1.0, MIT license; source and license are included in assets/js/daterangepicker/.
+
+Bundled Mapbox GL JS 3.8.0 is copyright Mapbox, Inc. and is licensed under the [Mapbox Terms of Service](https://www.mapbox.com/legal/tos/) for use with authorised Mapbox products through an active Mapbox account. Property Hive does not provide a Mapbox account or licence. Users who enable Mapbox must supply their own public access token and ensure that their use is permitted by their Mapbox agreement. The applicable licence and third-party notices are included in assets/js/mapbox/LICENSE.txt.
 
 == Installation ==
 
@@ -192,6 +225,46 @@ The free core plugin contains the foundations that you need to create a property
 16. Not using a CRM? Property Hive comes with a free CRM to manage applicants, email matching properties to them, record viewings and more
 
 == Changelog ==
+
+= 2.5.0 - 2026-11-26 =
+* Added progress updates when generating applicant lists, with results appearing as they are processed.
+* Added a 'Remove' option for files uploaded through admin additional fields of type 'File'
+* Added fallback exchange-rate services to improve reliability when updating property currency conversions.
+* Added a developer filter to completely disable property enquiries.
+* Added accessible labels across property search, enquiry, registration, login and account forms.
+* Added accessible labels for search results, sorting, pagination, account navigation and viewing tables.
+* Added descriptive alternative text for property photos, floorplans, EPCs and brochures across page-builder integrations.
+* Added descriptive titles for map, Street View and virtual-tour embeds.
+* Added screen-reader announcements for form messages, required dropdowns, selected account sections and links that open dialogs.
+* Added accessible labels for admin brochure, EPC and floorplan controls.
+* Added CSV formula-injection protection to applicant-list exports.
+* Updated applicant list generation to process contacts in batches, reducing memory usage on websites with large applicant databases.
+* Updated applicant CSV exports to process results in batches.
+* Updated property and applicant matching to reduce unnecessary queries, object creation and checks.
+* Updated matching to use published properties and contacts, with earlier filtering of applicants who have opted to receive matching properties.
+* Updated automatic matching emails to avoid unnecessary price and market-status checks for properties that no longer match an applicant's requirements.
+* Updated license settings to mask saved keys and prevent full keys appearing in page fields or error messages.
+* Updated administrative AJAX requests with additional security-token verification.
+* Updated property enquiry processing to validate permitted fields, required values, email addresses, choices, dates, numbers and submission sizes before sending or saving enquiries.
+* Updated room and description names with additional sanitization.
+* Updated output escaping across admin screens, notes, solicitor details and media previews.
+* Updated polygon-based address searches with stricter coordinate validation and safer database queries.
+* Updated property search forms, form-field labels, radio groups and account tables with improved accessibility markup.
+* Updated password recovery to focus the email field automatically when the form opens.
+* Updated decorative required-field asterisks to be hidden from screen readers.
+* Updated Mapbox documentation and settings guidance to clarify account, access-token and licensing requirements.
+* Removed the "Restart setup wizard" prompt from settings that showed sometimes on development sites.
+* Removed dialog announcements from Elementor image links configured to open without a gallery dialog.
+* Removed unnecessary object creation and repeated checks from property and applicant matching.
+* Corrected Elementor property-result counts across paginated results.
+* Corrected search result field customizations not being applied during AJAX requests, including infinite scrolling.
+* Corrected search form settings fields becoming unexpandable after dragging them between lists.
+* Corrected direct REST API access to off-market properties when the website is configured to redirect visitors away from them.
+* Corrected deprecated-property warnings when working with contacts.
+* Corrected input labels referencing the wrong field IDs.
+* Corrected duplicate IDs and label associations in cascading taxonomy dropdowns.
+* Corrected missing accessible labels on dynamically populated cascading taxonomy dropdowns.
+* Corrected duplicate email-field IDs in the password recovery form.
 
 = 2.4.0 - 2026-09-23 =
 * Added new onboarding wizard when people activate the plugin for the first time
